@@ -25,7 +25,7 @@ A Telegram bot that analyzes your resume against a job description using AI and 
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/profaxen/job-bot.git
+   git clone https://github.com/abraj12/telebot
    cd job-bot
    ```
 
@@ -36,8 +36,8 @@ A Telegram bot that analyzes your resume against a job description using AI and 
 
 3. Create a `.env` file:
    ```
-   BOT_TOKEN=your_telegram_bot_token
-   GROQ_API_KEY=your_groq_api_key
+   BOT_TOKEN=YOUR API KEY
+   GROQ_API_KEY=UR KEY
    ```
 
 4. Start the bot:
